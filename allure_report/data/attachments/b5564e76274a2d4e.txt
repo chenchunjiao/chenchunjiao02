@@ -1,5 +1,0 @@
-for each--start: 打开添加项目页
-新增项目名称: 2d9a166252a743a8b12a162c2
-获取页面 table 表格-项目名称列全部内容: ['2d9a166252a743a8b12a162c2', '98ed371d3f2a4624b239be87a', '598c998a1e784c89ac1036d2e', '451f9caa7dbc4032850a38707', '083d8276222d40aeb21c3fdee', '4e1ba8f63afb4113aaee5e194', 'e81bb4bcd0ee43268854408ca', '698bfdabe738407b8187f4581', 'd787436ad5fb42889017a597a', '72960250ccd940ed818380bf1', 'b472e1b1797e4f98ad2a08598', '7dafdff56f09461d85ae0c581', '373ff5b7d048441caffe7e8a6', '43b05d0f637f4b4f9d7c8412e', 'cb33fd6869f5481c9165b96d0']
-for each--end: 后置操作
-capture_screenshot:False
