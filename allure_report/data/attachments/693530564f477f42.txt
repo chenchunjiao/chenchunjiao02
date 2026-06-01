@@ -1,0 +1,6 @@
+----------False
+xxxxxxxxxxx:only-on-failure
+xxxxxxxxxxx:True
+capture_screenshot:True
+-----------------test-results\test-failed-1.png
+-----------------test-results\test-failed-2.png

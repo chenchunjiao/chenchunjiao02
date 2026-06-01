@@ -1,0 +1,5 @@
+for each--start: 打开添加项目页
+新增项目名称: 29f9a36539a0455a836c35f88
+获取页面 table 表格-项目名称列全部内容: ['29f9a36539a0455a836c35f88', 'ada7e53592244ba88c5972a73', '3cf0ddda8abc4ea284180693d', '64f56cb6d12f44938078bd37f', '2956b994ee2749739ebfe6611', 'a2478a6f805143dcb4d5842dc', 'ebcb3002cb9249fa982afaa37', '8271f8ae0a464552b9629a34d', '7683d6ea2ff04824bfc705c5a', 'adc761d072da44b88bf7f23ba', '11aa24bd47854ca8a5ca86933', '5b598703fa63481d96e886a7e', '3a1621a3c53f425c89ec0468a', 'ec381194947041bd8345161d5', 'd0d4eddfd1fc4724b1ec55ad4']
+for each--end: 后置操作
+capture_screenshot:False

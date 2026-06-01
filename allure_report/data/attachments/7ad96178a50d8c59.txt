@@ -1,0 +1,3 @@
+for each--start: 打开项目列表页
+capture_screenshot:True
+-----------------test-results\cases-test-project-list-py-testprojectlist-test-add-project-400-chromium\test-failed-1.png
